@@ -13,6 +13,3 @@
 ## 📊 Estatísticas
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=DanielCanaud&show_icons=true&theme=tokyonight)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=DanielCanaud&layout=compact&theme=tokyonight)
-
-## 🌐 Portfólio
-👉 [Acesse meu portfólio](https://seu-site.com)
