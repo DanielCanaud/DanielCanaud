@@ -1,9 +1,8 @@
 # Olá, eu sou o Daniel Canaud 👋
 
-🎯 Buscando oportunidade de estágio em Desenvolvimento Front-End  
+🎯 Buscando oportunidade de estágio em Desenvolvimento
 🎓 Graduando em Engenharia de Software (UniAnchieta)  
 📚 Estudante do Bootcamp Full Stack da Refatorando  
-🧠 Pessoa autista (TEA) — foco, lógica e atenção aos detalhes como principais forças
 
 ## 🛠️ Tecnologias 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)  
