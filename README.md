@@ -1,8 +1,8 @@
 # Olá, eu sou o Daniel Canaud 👋
 
-🎯 Buscando oportunidade de estágio em Desenvolvimento
-🎓 Graduando em Análise e Desenvolvimento de Sistemas (Estácio de Sá)  
-📚 Estudante do Bootcamp Full Stack da Refatorando  
+🎯 Buscando ortunidade  em Desenvolvimento
+🎓 Graduando em Engenharia de Software (Estácio de Sá)  
+📚 Estudante do Bootcamp Full Stack dados & analytics power of data 
 
 ## 🛠️ Tecnologias 
 <!-- Frontend -->
